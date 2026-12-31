@@ -2,7 +2,7 @@
 
 [Yamagi Quake II](https://github.com/yquake2/yquake2) on the Volvo Sensus head unit (IHU, Windows Embedded Compact 7 with Qt 5.1), with touch controls or an Xbox pad. For a parked car.
 
-**0.1.1-beta, simulator only.** Nobody has tried it in a car yet: whether a unit is fast enough, or takes the app's graphics set-up at all, is not known.
+**0.1.1-beta. No car has run it yet:** it was tried on a PC only, in a simulator and in an emulation of the head unit. Whether a unit is fast enough, or takes the app's graphics set-up at all, is not known.
 
 > [!CAUTION]
 > Unofficial software can damage the head unit; you use this at your own risk. Do not use it while driving.
