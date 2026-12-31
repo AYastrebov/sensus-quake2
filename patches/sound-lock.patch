@@ -1,0 +1,12 @@
+--- a/src/client/sound/sdl.c
++++ b/src/client/sound/sdl.c
+@@ -1222,6 +1222,9 @@
+ 
+ 	if (!soundtime)
+ 	{
++#ifndef USE_SDL3
++		SDL_UnlockAudio();
++#endif
+ 		return;
+ 	}
+ 

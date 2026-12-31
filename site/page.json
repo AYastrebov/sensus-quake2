@@ -1,0 +1,34 @@
+{
+  "tint": "#ffb27a",
+  "ink": "#2b1405",
+  "accent": "#a84300",
+  "headline": "Quake II on your Volvo's Sensus screen, while parked",
+  "lead": "The open-source engine Yamagi Quake II, with touch controls or an Xbox pad. Bring the game data on a USB stick.",
+  "hero": {
+    "image": "images/parked.png",
+    "alt": "The app asks whether the car is parked"
+  },
+  "does": [
+    "Plays in full screen, with touch controls below the picture.",
+    "With an Xbox pad the picture fills the whole app area. The pad needs the app [Gamepad](https://github.com/AYastrebov/sensus-gamepad).",
+    "Stops when the unit says that the car drives, and goes on only after a tap."
+  ],
+  "know": [
+    "**No game data is included.** It needs `baseq2/pak0.pak` on a USB stick, of your own copy of Quake II or of id Software's free demo.",
+    "**No car has run it yet.** It has run on a PC only, in an emulation of the head unit, so nobody knows how fast it is on a unit.",
+    "**Only while parked.**"
+  ],
+  "shots": [
+    {
+      "image": "images/controls.png",
+      "alt": "A stick and buttons for touch",
+      "caption": "Touch controls"
+    }
+  ],
+  "car": {
+    "3.2": "No report yet",
+    "3.0 and 3.1": "No report yet"
+  },
+  "licence": "GPL-2.0",
+  "credits": "The engine is [Yamagi Quake II](https://github.com/yquake2/yquake2). Quake II is a trademark of id Software, which has nothing to do with this app."
+}

@@ -1,0 +1,7 @@
+build/
+dist/
+target/
+__pycache__/
+baseq2/
+data/
+*.pak

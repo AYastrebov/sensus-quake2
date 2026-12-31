@@ -1,0 +1,5 @@
+# What the page tells the program
+stick(int,int)   page_stick
+look(int,int)    page_look
+keys(int)        page_keys
+act(int)         page_act

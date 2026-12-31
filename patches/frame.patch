@@ -1,0 +1,37 @@
+--- a/src/common/frame.c
++++ b/src/common/frame.c
+@@ -164,6 +164,7 @@
+ 	printf("Architecture: %s\n", YQ2ARCH);
+ }
+ 
++#ifndef YQ2_IHU
+ static void
+ Qcommon_Mainloop(void)
+ {
+@@ -214,6 +215,16 @@
+ 		oldtime = newtime;
+ 	}
+ }
++#else
++static void Qcommon_Frame(int usec);
++/* one turn of the loop above, called by the page's own loop */
++void
++Qcommon_Step(int usec)
++{
++	curtime = (int)(Sys_Microseconds() / 1000ll);
++	Qcommon_Frame(usec);
++}
++#endif
+ 
+ void Qcommon_ExecConfigs(qboolean gameStartUp)
+ {
+@@ -426,7 +437,9 @@
+ 	Com_Printf("*************************************\n\n");
+ 
+ 	// Call the main loop
++#ifndef YQ2_IHU
+ 	Qcommon_Mainloop();
++#endif
+ }
+ 
+ #ifndef DEDICATED_ONLY

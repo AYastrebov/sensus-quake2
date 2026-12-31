@@ -1,0 +1,1 @@
+https://git.musl-libc.org/git/musl commit 35ae119d772ca38e23cb04d03c978b89aa8334f1 (Mon Dec 21 21:42:45 2026 -0500). MIT, see COPYRIGHT. Copied: the headers and single files of src/, unchanged but for wchar_t in include/bits/alltypes.h, which is the compiler's; ../../engine/libc.c has what they need of a system.

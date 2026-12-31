@@ -1,0 +1,1 @@
+https://github.com/yquake2/yquake2 commit a23d414e545f954731cdabaca11ab31452503e06 (Wed Dec 30 20:57:11 2026 +0100). Copied: src without refresh/soft and refresh/gl1, LICENSE, README.md, CMakeLists.txt. Changed: see ../../patches.
