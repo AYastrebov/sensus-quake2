@@ -7,9 +7,11 @@
 > [!CAUTION]
 > Unofficial software can damage the head unit; you use this at your own risk. Do not use it while driving.
 
-| Is the car parked? | Touch controls |
-|---|---|
-| ![The page asks whether the car is parked](images/parked.png) | ![The touch controls below the place of the picture](images/controls.png) |
+| With an Xbox pad | With touch | Is the car parked? |
+|---|---|---|
+| ![Quake II fills the app area](images/game-pad.png) | ![The game above, a stick and buttons below it](images/game-touch.png) | ![The page asks whether the car is parked](images/parked.png) |
+
+The pictures are from the unit's own system in an emulator on a PC, with id Software's free demo; the frame rate in one of them is the PC's, not a unit's.
 
 ## The game data is yours to bring
 
@@ -56,4 +58,4 @@ The build, the view program and the simulator are [sensus-kit](https://github.co
 
 ## Licences
 
-GPL-2.0-or-later, [LICENSE](LICENSE), because of the engine. Other people's parts: [THIRD-PARTY.md](THIRD-PARTY.md). The game data is under id Software's own terms and is not here. Quake II is a trademark of id Software, which has nothing to do with this app.
+GPL-2.0-or-later, [LICENSE](LICENSE), because of the engine. Other people's parts: [THIRD-PARTY.md](THIRD-PARTY.md). The game data is under id Software's own terms and is not here. Quake II is a trademark of id Software, which has nothing to do with this app. The game's graphics in the pictures belong to id Software and are not included in the app.

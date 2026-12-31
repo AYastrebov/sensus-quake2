@@ -1,7 +1,7 @@
 # Quake II
 
 A tile app for Volvo Sensus head units (IHU): Windows CE 7 on ARM, Qt 5.1.0, 768x1024 portrait. PackageID `0x000000C2`: never change it.
-**GPL-2.0-or-later: nothing of it goes into the kit, and never Slint beside it. Never commit or package game data** (`pak0.pak`, anything taken out of it), nor pictures of it.
+**GPL-2.0-or-later: nothing of it goes into the kit, and never Slint beside it. Never commit or package game data** (`pak0.pak`, anything taken out of it). A few screenshots of the running game are allowed in `images/` (the maintainer's decision, 2026-12-31), always with the credit to id Software beside them; never in the package.
 **Read `kit/AGENTS.md` first**: the kit (`kit/`, a pinned submodule of sensus-kit) has the view program, the build, the simulator, and the rules that keep a unit working. They hold here.
 
 ## Layout

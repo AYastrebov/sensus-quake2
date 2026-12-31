@@ -5,8 +5,8 @@
   "headline": "Quake II on your Volvo's Sensus screen, while parked",
   "lead": "The open-source engine Yamagi Quake II, with touch controls or an Xbox pad. Bring the game data on a USB stick.",
   "hero": {
-    "image": "images/parked.png",
-    "alt": "The app asks whether the car is parked, between the unit's clock and its climate bar"
+    "image": "images/game-pad.png",
+    "alt": "Quake II in full screen, between the unit's clock and its climate bar: a corridor with crates and a soldier"
   },
   "does": [
     "Plays in full screen, with touch controls below the picture.",
@@ -20,6 +20,16 @@
   ],
   "shots": [
     {
+      "image": "images/game-touch.png",
+      "alt": "The game above, a stick and buttons below it",
+      "caption": "Without a pad: touch controls below the picture"
+    },
+    {
+      "image": "images/parked.png",
+      "alt": "The app asks whether the car is parked, between the unit's clock and its climate bar",
+      "caption": "It asks first whether the car is parked"
+    },
+    {
       "image": "images/stick.png",
       "alt": "The app asks for the USB stick with the file baseq2/pak0.pak",
       "caption": "It waits for your game data"
@@ -30,8 +40,8 @@
     "3.0 and 3.1": "No report yet"
   },
   "licence": "GPL-2.0",
-  "credits": "The engine is [Yamagi Quake II](https://github.com/yquake2/yquake2). Quake II is a trademark of id Software, which has nothing to do with this app.",
-  "shots_note": "The unit's own system runs there, so its clock and climate bar are around the app.",
+  "credits": "The engine is [Yamagi Quake II](https://github.com/yquake2/yquake2). Quake II is a trademark of id Software, which has nothing to do with this app. The game's graphics in the pictures belong to id Software and are not included in the app.",
+  "shots_note": "The unit's own system runs there, so its clock and climate bar are around the app. The game is id Software's free demo; the frame rate in the picture is the PC's, not a unit's.",
   "install": [
     "The app is in the branch `beta` only: under **Repositories**, set the **Branch** button of `AYastrebov/sensus-apps` to `beta` first."
   ]
