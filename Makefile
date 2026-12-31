@@ -11,7 +11,7 @@ LIBC := $(patsubst $(M)/src/%.c,build/libc/%.o,$(wildcard $(M)/src/*.c))
 CORE_SRC := $(filter-out %/gl3_sdl.c,$(wildcard $(addprefix $(Q)/,client/cl_*.c client/curl/*.c client/input/gyro.c client/menu/*.c client/vid/vid.c common/*.c common/shared/*.c common/unzip/*.c common/unzip/miniz/*.c server/*.c))) \
   $(addprefix $(Q)/client/sound/,ogg.c sdl.c sound.c wave.c openal.c qal.c)
 REF_SRC  := $(filter-out %/gl3_sdl.c,$(wildcard $(Q)/client/refresh/gl3/*.c)) $(Q)/client/refresh/gl3/glad-gles3/src/glad.c $(addprefix $(Q)/client/refresh/files/,common.c models.c pcx.c stb.c surf.c wal.c pvs.c) $(Q)/common/shared/shared.c $(Q)/common/md4.c
-GAME_SRC := $(addprefix $(Q)/common/shared/,flash.c rand.c shared.c) $(shell find $(Q)/game -name '*.c')
+GAME_SRC := $(addprefix $(Q)/common/shared/,flash.c rand.c shared.c) $(sort $(shell find $(Q)/game -name '*.c'))
 CORE_OBJ := $(patsubst $(Q)/%.c,build/core/%.o,$(CORE_SRC)) build/core/sys.o build/core/in.o
 REF_OBJ  := $(patsubst $(Q)/%.c,build/ref/%.o,$(REF_SRC)) build/ref/gl.o build/ref/hunk.o
 GAME_OBJ := $(patsubst $(Q)/%.c,build/game/%.o,$(GAME_SRC))
